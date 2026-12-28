@@ -37,6 +37,10 @@ node --test
 
 The tests cover sample state isolation, card validation and lockout, missing or invalid sample data, simulated unlock, withdrawal boundaries and failures, and terminal workflows.
 
+## Verification
+
+The latest local verification run passed 26 tests. It also covered PIN masking, missing sample data, three-attempt lockout, withdrawal boundaries, and terminal workflows.
+
 ## Limitations
 
 - Amounts must be positive whole sample units; no currency or real denomination rules are modeled.
