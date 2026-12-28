@@ -1,0 +1,13 @@
+{
+  "name": "atm-simulation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample-data ATM withdrawal simulation",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
